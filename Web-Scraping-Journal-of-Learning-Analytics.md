@@ -1,4 +1,4 @@
-
+![](https://drive.google.com/open?id=1wbg4Z5ttKbUs5beG5MQ0_TNyw5_4WIJm)
 # Descripción
 
 Esta Wiki forma parte del desarrollo de la práctica 1 de la asignatura de Tipología y ciclo de vida de los datos, del Máster en Ciencia de Datos en la Universitat Oberta de Catalunya.
