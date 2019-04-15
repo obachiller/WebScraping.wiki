@@ -16,15 +16,15 @@ Oscar Javier Bachiller Sandoval
 
 # Carpetas
 
-Dataset: al interior se encuentra el dataset generado a partir del procedimiento de Web Scrapiong y que contiene los datos extraídos
+**Dataset:** al interior se encuentra el dataset generado a partir del procedimiento de Web Scrapiong y que contiene los datos extraídos
 
-Notebooks: al interior se encuentras tres archivos de tipo jupyter notebook
+**Notebooks:** al interior se encuentras tres archivos de tipo jupyter notebook
 
-Practica API UOC Oscar Bachiller.ipynb corresponde con el uso de una API para el acceso a datos provista por HackerNews
+_Practica API UOC Oscar Bachiller.ipynb_ corresponde con el uso de una API para el acceso a datos provista por HackerNews
 
-Practica Web Scraping UOC Oscar Bachiller Sin Ejecutar.ipynb corresponde al procedimiento de Web Scraping sin ser ejecutado el notebook (para mayor legibilidad)
+_Practica Web Scraping UOC Oscar Bachiller Sin Ejecutar.ipynb_ corresponde al procedimiento de Web Scraping sin ser ejecutado el notebook (para mayor legibilidad)
 
-Practica Web Scraping UOC Oscar Bachiller Ejecutado.ipynb corresponde al procedimiento de Web Scraping una vez se ha ejecutado el notebook y en dónde se puede visualizar los resultados obtenidos
+_Practica Web Scraping UOC Oscar Bachiller Ejecutado.ipynb_ corresponde al procedimiento de Web Scraping una vez se ha ejecutado el notebook y en dónde se puede visualizar los resultados obtenidos
 
 
     
