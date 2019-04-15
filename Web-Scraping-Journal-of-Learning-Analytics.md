@@ -1,4 +1,4 @@
-![](https://drive.google.com/open?id=1wbg4Z5ttKbUs5beG5MQ0_TNyw5_4WIJm)
+![](https://en.wikipedia.org/wiki/Open_data#/media/File:LOD_Cloud_2014-08.svg)
 # Descripción
 
 Esta Wiki forma parte del desarrollo de la práctica 1 de la asignatura de Tipología y ciclo de vida de los datos, del Máster en Ciencia de Datos en la Universitat Oberta de Catalunya.
